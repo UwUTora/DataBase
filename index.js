@@ -27,6 +27,7 @@ let movie = [{
 }
 ]
 
+// API Movie
 app.get("/api/movie", async (req, res) => {
     try {
 
